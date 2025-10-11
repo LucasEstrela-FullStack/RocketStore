@@ -5,8 +5,10 @@ import "./globals.css";
 const inter = Inter({ subsets: ['latin'], variable: "--font-inter"})
 
 export const metadata: Metadata = {
-  title: "Rocket Store",
-  description: "E-commerce moderno",
+  title: {
+    template: "%s | RocketStore",
+    default: "RocketStore",
+  },
 };
 
 
