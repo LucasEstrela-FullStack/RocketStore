@@ -1,6 +1,9 @@
 describe('add product to cart', () => {
+  beforeEach(() => {
+    cy.visit('/')
+  })
+
   it('should be able to navigate to the product page and add it to the cart', () => {
-    cy.visit('http://localhost:3000')
 
     cy.get('a[href^="/product"]').first().click()
 
